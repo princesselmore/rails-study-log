@@ -1,10 +1,15 @@
-# Chika Kimura's notes
+# rails-study-log
 
-Hey, I'm Chika Kimura, a full stack developer. Right now I'm learning Rails. Day to day: TypeScript and Laravel. Focused on reverse engineering.
+Small ui kit experiments by Chika Kimura. Collecting reusable components and layout ideas.
 
-## Today
-- Collecting small notes and project ideas here.
-- Based in Tokyo.
+## Run
+
+```console
+$ npm install
+$ npm run dev
+```
 
 ## TODO
-- [ ] Organize links and snippets
+
+- [ ] Document keyboard shortcuts
+- [ ] Add a dark theme pass
